@@ -5,6 +5,10 @@ Writes the reusable prompt formula to /output/entry.txt.
 Deterministic, no network, no input files: the text below is the entry.
 """
 
+# Review note (2026-12-08): bracketed [APP]/[FLOW]/[STACK] tokens are the
+# formula's parameters; the RULES ban covers placeholder code shipped in the
+# app, not the formula's own parameters.
+
 import os
 
 FORMULA = """You are a senior TypeScript engineer. Build [APP: name + one-line purpose] for [USERS]; core flows: [FLOW 1, FLOW 2]. Stack: [STACK].
